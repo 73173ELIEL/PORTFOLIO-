@@ -1,0 +1,42 @@
+# Déploie le portfolio statique (HTML/CSS/JS) sur GitHub Pages
+name: Déployer le portfolio sur GitHub Pages
+
+on:
+  # Déploiement automatique à chaque push sur la branche principale
+  push:
+    branches: ["principal"]
+  # Permet aussi de lancer le déploiement à la main depuis l'onglet Actions
+  workflow_dispatch:
+
+# Permissions minimales requises par GitHub Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Un seul déploiement à la fois ; on n'annule pas un déploiement en cours
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Préparer les fichiers statiques (racine du dépôt)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Déployer sur GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
