@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eliel — Développeur Web</title>
+  <meta name="description" content="Portfolio d'Eliel, développeur web front-end et full-stack.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%237c5cff'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>E</text></svg>">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#accueil" class="logo">eliel<span>.dev</span></a>
+      <button class="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#contact" class="btn btn-small">Me contacter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="accueil" class="hero">
+      <div class="container">
+        <p class="eyebrow"><span class="dot"></span> Disponible pour de nouveaux projets</p>
+        <h1>Bonjour, je suis <span class="grad">Eliel</span>.<br>
+          Je crée des <span class="typed" data-words="sites web modernes,applications rapides,interfaces soignées,expériences utiles"></span><span class="caret">|</span></h1>
+        <p class="lead">Développeur web passionné, je transforme des idées en produits numériques performants, accessibles et agréables à utiliser.</p>
+        <div class="hero-cta">
+          <a href="#projets" class="btn">Voir mes projets</a>
+          <a href="#contact" class="btn btn-ghost">Travaillons ensemble</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong data-count="3">0</strong><span>ans d'expérience</span></li>
+          <li><strong data-count="20">0</strong><span>projets réalisés</span></li>
+          <li><strong data-count="12">0</strong><span>technologies</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="apropos" class="section">
+      <div class="container about">
+        <div class="about-visual reveal">
+          <div class="avatar">E</div>
+          <div class="code-card">
+<pre><code><span class="k">const</span> eliel = {
+  role: <span class="s">"Développeur Web"</span>,
+  stack: [<span class="s">"JS"</span>, <span class="s">"React"</span>, <span class="s">"Node"</span>],
+  café: <span class="n">Infinity</span>,
+  curieux: <span class="n">true</span>
+};</code></pre>
+          </div>
+        </div>
+        <div class="reveal">
+          <h2 class="section-title"><span>01.</span> À propos</h2>
+          <p>Je suis un développeur web qui aime construire des choses utiles. Du design de l'interface jusqu'au déploiement, je m'attache à écrire un code propre et à livrer des expériences fluides sur tous les écrans.</p>
+          <p>J'aime apprendre de nouvelles technologies, résoudre des problèmes concrets et collaborer avec des équipes qui partagent le goût du travail bien fait.</p>
+          <ul class="about-list">
+            <li>Sites vitrines &amp; landing pages</li>
+            <li>Applications web (SPA)</li>
+            <li>API REST &amp; back-end</li>
+            <li>Intégration responsive</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section id="competences" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><span>02.</span> Compétences</h2>
+        <div class="skills-grid">
+          <article class="card reveal">
+            <div class="card-icon">◧</div>
+            <h3>Front-end</h3>
+            <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Tailwind</span></div>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">⚙</div>
+            <h3>Back-end</h3>
+            <div class="tags"><span>Node.js</span><span>Express</span><span>PHP</span><span>REST API</span><span>MySQL</span><span>MongoDB</span></div>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">⌘</div>
+            <h3>Outils</h3>
+            <div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Figma</span><span>Vite</span><span>npm</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><span>03.</span> Projets</h2>
+        <div class="filters reveal" role="tablist">
+          <button class="filter active" data-filter="all">Tous</button>
+          <button class="filter" data-filter="front">Front-end</button>
+          <button class="filter" data-filter="full">Full-stack</button>
+        </div>
+        <div class="projects-grid">
+          <article class="project reveal" data-cat="front">
+            <div class="project-thumb t1"><span>Boutique</span></div>
+            <div class="project-body">
+              <h3>E-commerce Shop</h3>
+              <p>Boutique en ligne responsive avec panier dynamique, filtres produits et paiement simulé.</p>
+              <div class="tags"><span>React</span><span>CSS</span><span>LocalStorage</span></div>
+              <div class="project-links"><a href="https://github.com/73173ELIEL" target="_blank" rel="noopener">Code ↗</a><a href="#" >Démo ↗</a></div>
+            </div>
+          </article>
+          <article class="project reveal" data-cat="full">
+            <div class="project-thumb t2"><span>Tâches</span></div>
+            <div class="project-body">
+              <h3>Task Manager</h3>
+              <p>Application de gestion de tâches avec authentification, glisser-déposer et API REST.</p>
+              <div class="tags"><span>Node.js</span><span>Express</span><span>MongoDB</span></div>
+              <div class="project-links"><a href="https://github.com/73173ELIEL" target="_blank" rel="noopener">Code ↗</a><a href="#">Démo ↗</a></div>
+            </div>
+          </article>
+          <article class="project reveal" data-cat="front">
+            <div class="project-thumb t3"><span>Météo</span></div>
+            <div class="project-body">
+              <h3>Météo App</h3>
+              <p>Prévisions météo en temps réel par géolocalisation, avec graphiques et thème jour/nuit.</p>
+              <div class="tags"><span>JavaScript</span><span>API</span><span>Chart.js</span></div>
+              <div class="project-links"><a href="https://github.com/73173ELIEL" target="_blank" rel="noopener">Code ↗</a><a href="#">Démo ↗</a></div>
+            </div>
+          </article>
+          <article class="project reveal" data-cat="full">
+            <div class="project-thumb t4"><span>Blog</span></div>
+            <div class="project-body">
+              <h3>Blog Platform</h3>
+              <p>Plateforme de blog avec éditeur Markdown, commentaires et tableau de bord d'administration.</p>
+              <div class="tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+              <div class="project-links"><a href="https://github.com/73173ELIEL" target="_blank" rel="noopener">Code ↗</a><a href="#">Démo ↗</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARCOURS -->
+    <section id="parcours" class="section">
+      <div class="container">
+        <h2 class="section-title reveal"><span>04.</span> Parcours</h2>
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="when">2025 — Aujourd'hui</span>
+            <h3>Développeur Web Freelance</h3>
+            <p>Conception et développement de sites et d'applications pour des clients variés.</p>
+          </li>
+          <li class="reveal">
+            <span class="when">2024 — 2025</span>
+            <h3>Développeur Front-end — Stage</h3>
+            <p>Intégration de maquettes, création de composants React réutilisables, amélioration des performances.</p>
+          </li>
+          <li class="reveal">
+            <span class="when">2022 — 2024</span>
+            <h3>Formation en Développement Web</h3>
+            <p>Bases solides en algorithmique, développement front-end et back-end, bases de données.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container reveal">
+        <h2 class="section-title center"><span>05.</span> Contact</h2>
+        <p class="lead center">Un projet, une question ou simplement envie d'échanger ? Ma boîte de réception est toujours ouverte.</p>
+        <form class="contact-form" id="contactForm">
+          <div class="row">
+            <input type="text" name="name" placeholder="Votre nom" required>
+            <input type="email" name="email" placeholder="Votre e-mail" required>
+          </div>
+          <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
+          <button type="submit" class="btn">Envoyer le message</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+        <div class="socials">
+          <a href="https://github.com/73173ELIEL" target="_blank" rel="noopener">GitHub</a>
+          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:contact@example.com">E-mail</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Eliel — Conçu et développé avec ♥</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
