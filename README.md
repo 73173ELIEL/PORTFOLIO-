@@ -1,21 +1,21 @@
-# Portfolio — Eliel
+# Portfolio — Yao Koffi Eliel
 
-Portfolio personnel de développeur web : HTML, CSS et JavaScript, sans dépendance.
+Portfolio de développeur web : HTML, CSS et JavaScript, sans framework.
+Déployé automatiquement sur GitHub Pages à chaque push sur la branche `principal`.
 
 🔗 **En ligne :** https://73173eliel.github.io/PORTFOLIO-/
 
 ## Sections
-- Introduction
-- Travaux choisis
-- À propos et compétences
-- Parcours
-- Contact
+- Accueil : rôle, technologies, boutons, réseaux
+- À propos de moi : présentation, citation, parcours
+- Réalisations : onglets Projets et Stack technique
+- Contact : coordonnées (e-mail, téléphone, WhatsApp) et formulaire
 
 ## Personnaliser
-- **Textes, projets, parcours :** `index.html`
-- **Couleurs :** `--ink` et `--paper` en haut de `style.css` (deux couleurs, inversées en mode sombre)
-- **Adresse e-mail :** remplacer `contact@example.com` dans `index.html`
-- **Liens LinkedIn et projets :** remplacer les `href` dans `index.html`
+- **Photo :** ajouter `photo.jpg` à la racine et remplacer `<span>YKE</span>` par `<img src="photo.jpg" alt="Yao Koffi Eliel">` dans `index.html`
+- **Projets, parcours, textes :** `index.html`
+- **Rôles qui défilent :** tableau `roles` dans `script.js`
+- **Couleurs :** `--bg` et `--fg` en haut de `style.css` (deux couleurs seulement)
 
 ## Lancer en local
-Ouvrir simplement `index.html` dans un navigateur.
+Ouvrir `index.html` dans un navigateur.
