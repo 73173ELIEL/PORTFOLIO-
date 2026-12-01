@@ -2,7 +2,7 @@
 
 Portfolio personnel de développeur web : HTML, CSS et JavaScript, sans dépendance.
 
-🔗 **En ligne :** https://73173ELIEL.github.io/portfolio/
+🔗 **En ligne :** https://73173eliel.github.io/PORTFOLIO-/
 
 ## Sections
 - Accueil (effet machine à écrire, compteurs)
