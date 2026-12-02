@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concours PIGIER CI — Démo</title>
+    <meta name="description" content="Version de démonstration (React + Tailwind CSS) de l'application de résultats du concours PIGIER CI.">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        // Couleurs reprises de la version d'origine (thème Bootstrap 5)
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0d6efd', 'primary-dark': '#0b5ed7',
+                        secondary: '#6c757d', 'secondary-dark': '#5c636a',
+                        success: '#198754', warning: '#ffc107', danger: '#dc3545',
+                        light: '#f8f9fa', dark: '#212529', muted: 'rgba(33,37,41,.75)',
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        body { color: #212529; }
+        /* Champs de formulaire identiques à la version d'origine */
+        .form-control {
+            display: block; width: 100%; padding: .375rem .75rem; font-size: 1rem; line-height: 1.5;
+            background: #fff; border: 1px solid #dee2e6; border-radius: .375rem;
+            transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+        }
+        .form-control-sm { padding: .25rem .5rem; font-size: .875rem; border-radius: .25rem; }
+        .form-control:focus { border-color: #86b7fe; outline: 0; box-shadow: 0 0 0 .25rem rgba(13,110,253,.25); }
+        .form-control[readonly] { background-color: #e9ecef; }
+        select.form-control {
+            appearance: none; padding-right: 2.25rem;
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+            background-repeat: no-repeat; background-position: right .75rem center; background-size: 16px 12px;
+        }
+    </style>
+</head>
+<body class="bg-light">
+    <div id="root"></div>
+
+    <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone@7.26.4/babel.min.js"></script>
+    <script type="text/babel" data-presets="react" src="app.jsx"></script>
+</body>
+</html>
