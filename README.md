@@ -12,7 +12,7 @@ Déployé automatiquement sur GitHub Pages à chaque push sur la branche `princi
 - Contact : coordonnées (e-mail, téléphone, WhatsApp) et formulaire
 
 ## Personnaliser
-- **Photo :** ajouter `photo.jpg` à la racine et remplacer `<span>YKE</span>` par `<img src="photo.jpg" alt="Yao Koffi Eliel">` dans `index.html`
+- **Photo :** remplacer `photo.jpg` à la racine (format portrait)
 - **Projets, parcours, textes :** `index.html`
 - **Rôles qui défilent :** tableau `roles` dans `script.js`
 - **Couleurs :** `--bg` et `--fg` en haut de `style.css` (deux couleurs seulement)
